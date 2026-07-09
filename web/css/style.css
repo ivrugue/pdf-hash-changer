@@ -1,0 +1,45 @@
+#dropZone{
+    border:3px dashed #6c757d;
+    border-radius:15px;
+    padding:60px;
+    text-align:center;
+    cursor:pointer;
+    transition:.25s;
+}
+
+#dropZone:hover{
+    border-color:white;
+}
+
+#dropZone.drag{
+    border-color:#0d6efd;
+    background-color: rgba(13, 110, 253, 0.05);
+}
+
+@keyframes cardFadeInUp {
+    from { 
+        opacity: 0; 
+        transform: translateY(15px); 
+    }
+    to { 
+        opacity: 1; 
+        transform: translateY(0); 
+    }
+}
+
+.file-card {
+    margin-bottom: 0px; 
+    animation: cardFadeInUp 0.3s ease-out forwards;
+    overflow: hidden;
+}
+
+.pdf-logo {
+    width: 1em;
+    height: 1em;
+    vertical-align: -0.125em;
+}
+
+.copies {
+    width: 3.8rem;
+}
+
