@@ -4,6 +4,10 @@ A web app that changes the hash of PDF files without altering their visual conte
 
 🔗 https://pdf-hash-changer.vercel.app
 
+## Preview
+
+![Screenshot](images/screenshot.png)
+
 ## What it does
 
 Re-saving a PDF with [pdf-lib](https://pdf-lib.js.org/) rebuilds the file's internal structure, which changes its binary hash (e.g. to avoid duplicate detection) while keeping the visible content exactly the same. The app lets you generate one or several copies of each PDF, each with a different hash.
